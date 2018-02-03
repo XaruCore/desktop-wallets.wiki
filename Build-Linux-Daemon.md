@@ -1,4 +1,3 @@
-# Build linux daemon
 
 Tested on Ubuntu 16.04
 
