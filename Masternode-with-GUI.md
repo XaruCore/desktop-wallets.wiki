@@ -4,7 +4,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * Go to _XaruNodes_ section and select _My XaruNodes_ tab
 * Click on _Create..._ button
 * In the Alias field, write any name your XaruNode.
-* In the Address field, your external IP address : port P2P (default 43210) click OK.
+* In the Address field, your external IP address : port P2P (default 23450) click OK.
 * Open the port on your router/firewall
 * Click _Copy address_ button and Send to the address 20000 XAR exactly, and wait for 20 confirmations
 * Click button “Get Config” and copy the contents.
