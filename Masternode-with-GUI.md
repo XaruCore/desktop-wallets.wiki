@@ -6,7 +6,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * In the Alias field, write any name your XaruNode.
 * In the Address field, your external IP address : port P2P (default 43210) click OK.
 * Open the port on your router/firewall
-* Click _Copy address_ button and Send to the address 20000 MNB exactly, and wait for 20 confirmations
+* Click _Copy address_ button and Send to the address 20000 XAR exactly, and wait for 20 confirmations
 * Click button “Get Config” and copy the contents.
 * Create or Edit a file named XaruCoin.conf inside this folder
   * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\XaruBagCoin`
