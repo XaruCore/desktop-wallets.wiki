@@ -21,7 +21,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), etc. 
    - Recommended VPS size at least 1gb RAM 
    - **It must be Ubuntu 16.04 (Xenial)**
-* Log into your VPS and [install the XaruCoin daemon following this guide](https://github.com/xarucoin/XaruCoin/wiki/Linux-Install)
+* Log into your VPS and [install the XaruCoin daemon following this guide](https://github.com/xarucoin/XaruCoin/wiki/Build-Linux-Daemon)
 * Wait for Synchronize it
 * Stop the wallet with `./xarucoind stop`
 * Edit the config with `nano ~/.XaruCoin/XaruCoin.conf` and the same config than your local wallet 
