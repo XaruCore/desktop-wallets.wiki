@@ -9,7 +9,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * Click _Copy address_ button and Send to the address 20000 XAR exactly, and wait for 20 confirmations
 * Click button “Get Config” and copy the contents.
 * Create or Edit a file named XaruCoin.conf inside this folder
-  * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\XaruBagCoin`
+  * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\XaruCoin`
   * Mac: `~/Library/Application Support/XaruCoin`
   * Linux: `~/.XaruCoin`
 * Replace the rpcuser, rpcpass and port field. 
