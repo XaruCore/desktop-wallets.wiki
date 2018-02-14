@@ -15,6 +15,7 @@ For security reasons, please made a backup of your wallet.dat before start
 * Replace the rpcuser, rpcpass and port field.
 * Open the port on your router/firewall
 * Restart the wallet
+* Unlock your wallet
 * Press button _Start_ to start your XaruNode
 
 ## VPS Setup 
