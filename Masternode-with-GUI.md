@@ -12,5 +12,5 @@ For security reasons, please made a backup of your wallet.dat before start
   * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\XaruCoin`
   * Mac: `~/Library/Application Support/XaruCoin`
   * Linux: `~/.XaruCoin`
-* Replace the rpcuser, rpcpass and port field. 
-* Restart the wallet and press button _Start_ your XaruNode
+* Replace the rpcuser, rpcpass and port field.
+* Restart the wallet, unlock it, and press button _Start_ your XaruNode
