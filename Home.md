@@ -7,3 +7,6 @@
 * [How to setup a Masternode with GUI](https://github.com/xarucoin/XaruCoin/wiki/Masternode-with-GUI)
 
 * [How to setup a Masternode with Linux Daemon](https://github.com/xarucoin/XaruCoin/wiki/Masternode-with-Linux-Daemon) 
+
+* [Add Nodes List](https://github.com/xarucoin/XaruCoin/wiki/Nodes) 
+
