@@ -1,4 +1,6 @@
-# Add Nodes List (updated on 26th June 2018)
+Updated on 26th June 2018.
+
+If your wallet does not synchronize, then try by adding the following nodes into your `XaruCoin.conf` file and restart the wallet.
 ```
 addnode=104.238.173.229:23450
 addnode=80.211.143.155:23450
