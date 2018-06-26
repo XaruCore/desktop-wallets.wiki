@@ -1,12 +1,12 @@
-# Welcome to the XaruCoin wiki!
+# Welcome to the XaruCoin Wiki!
 
-* [How to Build Linux Daemon](https://github.com/xarucoin/XaruCoin/wiki/Build-Linux-Daemon)
+* [Add Nodes List](https://github.com/XaruCore/desktop-wallets/wiki/Add-Nodes-List)
 
-* [How to setup a Cold Wallet Masternode](https://github.com/xarucoin/XaruCoin/wiki/Cold-Wallet-Masternode-Setup)
+* [How to Build Linux Daemon](https://github.com/XaruCore/desktop-wallets/wiki/Build-Linux-Daemon)
 
-* [How to setup a Masternode with GUI](https://github.com/xarucoin/XaruCoin/wiki/Masternode-with-GUI)
+* [How to setup a Cold Wallet Masternode](https://github.com/XaruCore/desktop-wallets/wiki/Cold-Wallet-Masternode-Setup)
 
-* [How to setup a Masternode with Linux Daemon](https://github.com/xarucoin/XaruCoin/wiki/Masternode-with-Linux-Daemon) 
+* [How to setup a Masternode with GUI](https://github.com/XaruCore/desktop-wallets/wiki/Masternode-with-GUI)
 
-* [Add Nodes List](https://github.com/xarucoin/XaruCoin/wiki/Nodes) 
+* [How to setup a Masternode with Linux Daemon](https://github.com/XaruCore/desktop-wallets/wiki/Masternode-with-Linux-Daemon)
 
