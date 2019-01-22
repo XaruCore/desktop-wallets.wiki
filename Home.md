@@ -1,3 +1,12 @@
+# **IMPORTANT ANNOUNCEMENT**
+
+### Xaru Coin is being swapped to Merge Coin.
+
+### The swap is open until the **15th of February 2019**.
+
+### All the details for the swap can be found at https://kb.projectmerge.org/swap-to-merge/swap-instructions
+
+
 # Welcome to the XaruCoin Wiki!
 
 * [Add Nodes List](https://github.com/XaruCore/desktop-wallets/wiki/Add-Nodes-List)
